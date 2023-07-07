@@ -1,0 +1,1 @@
+Bàn ủi hơi nước cầm tay Xiaomi Zanjia GT-306LW chính hãng có dung tích bình chứa 150ml, công suất 1200W, điện áp đầu vào 220V. Xiaomi Zanjia GT-306LW trang bị 3 lớp bảo vệ an toàn, khử khuẩn và khử trùng 99.90%, mạnh mẽ xóa tan mọi nếp nhăn. Chi tiết: https://gigadigital.vn/dien-gia-dung/ban-ui-hoi-nuoc-cam-tay-xiaomi-zan-jia-gt-306lw
