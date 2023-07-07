@@ -1,0 +1,1 @@
+Smart Tivi QNED LG 4K 65 inch 65QNED7SSQA với bộ xử lý AI α5 Thế hệ 5 4K, màn hình 4K QNED, gam màu rộng Nano Color Pro, hệ điều hành webOS Smart TV tích hợp ThinQ, điều khiển từ xa Magic Remote, cùng kho ứng dụng đa dạng mang đến trải nghiệm hình ảnh, âm thanh chất lượng. Chi tiết: https://gigadigital.vn/smart-tv/smart-tivi-qned-lg-4k-65-inch-65qned7ssqa
